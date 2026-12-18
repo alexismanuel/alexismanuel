@@ -8,13 +8,13 @@ pi coding agent + cmux + nvim enthusiast.
 
 ---
 
-## Hobby Projects
+## Featured Projects
 
-**[abcd](https://github.com/alexismanuel/abcd)** — dbt for context engineering. Compose LLM calls into a DAG: declarative YAML models, `{{ ref() }}` dependencies, content-hashed caching and selective execution. Treats prompt chains as a build system instead of ad-hoc scripts.
+**[pli](https://github.com/alexismanuel/pli)** — Software that remembers why. A single Markdown guide that helps coding agents document project decisions and make them easy to find through `AGENTS.md`.
 
-**[nogo](https://github.com/alexismanuel/nogo)** — Zero-config Notion cache reader for macOS. Reads the local Notion desktop cache and converts pages to Markdown on demand — no API, no setup, instant runs.
+**[nogo](https://github.com/alexismanuel/nogo)** — A Notion CLI for macOS. Search pages you've opened in the desktop app and turn them into Markdown straight from the local cache.
 
-**[pigeon](https://github.com/alexismanuel/pigeon)** — A custom pi coding agent implementation in Go. The agent that will power my own daily development workflow.
+**[slacker](https://github.com/alexismanuel/slacker)** — A Slack CLI for macOS. Search messages, catch up on channels and follow threads from the terminal, with JSON output for scripts.
 
 Also vibe coding some games 👀
 
