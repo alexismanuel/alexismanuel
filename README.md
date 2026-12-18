@@ -22,7 +22,7 @@ Also coding some games 👀
 
 ---
 
-## What I work on
+## Ownership areas
 
 **Data platforms & orchestration**
 Designing and standardizing data workflows with a focus on reliability, maintainability and data quality. At Continuity, I standardized Dagster-based orchestration across pipelines, reducing onboarding time for new data sources and cutting down production incidents.
@@ -30,7 +30,7 @@ Designing and standardizing data workflows with a focus on reliability, maintain
 **Geospatial & open data**
 Building systems on top of large public datasets (buildings, parcels, geographic risks, INSEE, INPI, BODACC). I extended a geographic risk query engine that improved coverage and consistency of risk signals for underwriters, and optimized a critical geo ingestion pipeline to run in hours instead of days; while using 4× fewer compute resources.
 
-**Data product ownership**
+**Data Intensive Apps**
 I own projects end-to-end. Recent examples: a company-wide Data Catalog rollout that improved data discoverability across teams, a full analytics stack rebuild, and an international risk scanning data platform from design to deployment.
 
 **AI**
